@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LATAM Airlines - FlySync</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen text-white">
+
+<!-- FONDO DEL ESTILO PRINCIPAL -->
+<div class="fixed inset-0"
+  style="
+    background-image:url('https://images.pexels.com/photos/1309644/pexels-photo-1309644.jpeg');
+    background-size:cover;
+    background-position:center;
+  ">
+</div>
+<div class="fixed inset-0 bg-black/50"></div>
+
+<!-- CONTENIDO -->
+<div class="relative z-20 flex flex-col min-h-screen">
+
+  <!-- Encabezado -->
+  <header class="w-full bg-white/10 backdrop-blur-lg py-4 flex justify-between px-10 items-center shadow-lg fixed top-0 left-0 z-30">
+    <h1 class="text-2xl font-extrabold text-blue-300">✈️ LATAM Airlines</h1>
+    <button onclick="volverAInicio()" class="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded-lg font-semibold">
+      Volver
+    </button>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="mt-32 mb-10 flex flex-col items-center px-6">
+    <h2 class="text-4xl font-extrabold mb-6 text-white drop-shadow-lg">Vuelos disponibles</h2>
+
+    <div id="listaVuelos" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 w-full max-w-6xl">
+      <!-- Aquí se cargarán los vuelos con JS -->
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-auto text-sm text-gray-300 text-center py-4">
+    © 2025 FlySync - LATAM Airlines
+  </footer>
+
+</div>
+
+<!-- Script -->
+<script src="latam.js"></script>
+</body>
+</html>

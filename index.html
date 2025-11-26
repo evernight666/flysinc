@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlySync ✈️ - Iniciar Sesión</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen text-white">
+
+<!-- FONDO ESTILO FLYSYNC -->
+<div class="fixed inset-0"
+  style="
+    background-image:url('https://images.pexels.com/photos/1309644/pexels-photo-1309644.jpeg');
+    background-size:cover;
+    background-position:center;
+  ">
+</div>
+<div class="fixed inset-0 bg-black/50"></div>
+
+<!-- CONTENIDO -->
+<div class="relative z-20 flex items-center justify-center min-h-screen px-6">
+
+  <div class="bg-white/10 backdrop-blur-lg p-10 rounded-3xl shadow-2xl w-[400px] text-center border border-white/20">
+    
+    <div class="text-5xl mb-3 drop-shadow-xl">✈️</div>
+    <h1 class="text-3xl font-extrabold mb-2 text-yellow-300">FlySync</h1>
+    <p class="text-sm text-cyan-100 mb-6">Inicio de Sesión</p>
+
+    <form id="loginForm" class="flex flex-col gap-4">
+
+      <input type="email" id="email" placeholder="Correo electrónico" required
+             class="p-3 rounded-lg text-black focus:ring-2 focus:ring-cyan-400 outline-none">
+
+      <input type="password" id="password" placeholder="Contraseña" required
+             class="p-3 rounded-lg text-black focus:ring-2 focus:ring-cyan-400 outline-none">
+
+      <button type="submit"
+        class="bg-gradient-to-r from-yellow-400 to-orange-500 hover:from-yellow-500 hover:to-red-500 
+               py-3 rounded-lg font-bold text-black transition shadow-lg hover:shadow-xl">
+        Ingresar
+      </button>
+
+    </form>
+
+    <p class="mt-6 text-sm text-cyan-200">
+      ¿No tienes cuenta?
+      <a href="/registro/registro.html" class="text-yellow-300 hover:underline font-semibold">
+        Regístrate
+      </a>
+    </p>
+  </div>
+
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

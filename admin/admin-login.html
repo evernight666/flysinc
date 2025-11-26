@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlySync - Panel Administrador</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      background-image: url('https://images.unsplash.com/photo-1529074963764-98f45c47344b?auto=format&fit=crop&w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-black/50 backdrop-blur-sm text-white">
+
+  <!-- TARJETA -->
+  <div class="bg-white/10 backdrop-blur-lg p-10 rounded-3xl shadow-2xl w-[380px] text-center border border-white/20">
+    
+    <div class="text-5xl mb-3 drop-shadow-xl">🧑‍✈️</div>
+    <h1 class="text-3xl font-extrabold mb-1">FlySync Admin</h1>
+    <p class="text-sm text-gray-200 mb-6">Acceso de Administrador</p>
+
+    <!-- FORMULARIO -->
+    <form id="adminLoginForm" class="flex flex-col gap-4">
+      
+      <select id="aerolinea" required 
+        class="p-3 rounded-lg text-black outline-none focus:ring-2 focus:ring-yellow-400">
+        <option value="">Selecciona Aerolínea</option>
+        <option value="LATAM">LATAM Airlines</option>
+        <option value="Sky">Sky Airline</option>
+        <option value="Viva">Viva Air</option>
+      </select>
+
+      <input type="text" id="usuario" placeholder="Usuario" required 
+        class="p-3 rounded-lg text-black focus:ring-2 focus:ring-yellow-400 outline-none">
+
+      <input type="password" id="password" placeholder="Contraseña" required 
+        class="p-3 rounded-lg text-black focus:ring-2 focus:ring-yellow-400 outline-none">
+
+      <button type="submit"
+        class="bg-gradient-to-r from-yellow-400 to-orange-500 hover:from-yellow-500 hover:to-red-500 
+               py-3 rounded-lg font-bold text-black shadow-lg hover:shadow-xl transition">
+        Ingresar
+      </button>
+
+    </form>
+
+    <p class="mt-6 text-sm text-gray-200">
+      🔙 <a href="../index.html" class="text-yellow-300 hover:underline font-semibold">
+        Volver al inicio
+      </a>
+    </p>
+  </div>
+
+  <script src="admin-login.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aeropuerto Internacional FlySync</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- NAVBAR -->
+<header class="bg-white/20 backdrop-blur-lg shadow-md fixed w-full z-50 border-b border-white/30">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center text-white drop-shadow">
+    <h1 class="text-2xl font-bold text-yellow-300">✈️ Aeropuerto Internacional FlySync</h1>
+
+    <nav class="hidden md:flex gap-6 font-medium">
+      <a href="#vuelos" class="hover:text-yellow-300">Estado de Vuelos</a>
+      <a href="#aerolineas" class="hover:text-yellow-300">Aerolíneas</a>
+      <a href="#servicios" class="hover:text-yellow-300">Servicios</a>
+      <a href="#terminales" class="hover:text-yellow-300">Terminales</a>
+      <a href="#contacto" class="hover:text-yellow-300">Contacto</a>
+    </nav>
+
+    <div class="flex gap-4">
+      <a href="index.html" class="text-yellow-300 font-bold hover:underline">Iniciar Sesión</a>
+      <a href="registro/registro.html" class="text-green-300 font-bold hover:underline">Crear Cuenta</a>
+      <a href="admin/admin-login.html" class="text-gray-200 hover:underline">Admin</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative h-[75vh] flex items-center justify-center text-white"
+  style="background-image:url('https://images.pexels.com/photos/1309644/pexels-photo-1309644.jpeg'); 
+  background-size:cover; background-position:center;">
+  
+  <div class="absolute inset-0 bg-black/50"></div>
+
+  <div class="relative text-center max-w-3xl px-6 mt-24">
+    <h2 class="text-5xl font-extrabold mb-4 drop-shadow-xl">Bienvenido al Aeropuerto Internacional FlySync</h2>
+    <p class="text-lg mb-6 text-gray-200">
+      Información de vuelos, servicios, aerolíneas, transporte y asistencia para todos los viajeros.
+    </p>
+
+    <a href="vuelos.html"
+       class="bg-yellow-400 hover:bg-yellow-500 text-black px-8 py-3 rounded-lg font-bold shadow-lg">
+       Consultar Estado de Vuelos
+    </a>
+  </div>
+</section>
+
+<!-- ESTADO DE VUELOS -->
+<section id="vuelos" 
+  class="relative py-20 px-6 bg-cover bg-center text-white"
+  style="background-image:url('https://images.pexels.com/photos/163792/airport-terminal-flight-schedule-travel-163792.jpeg');">
+
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative max-w-7xl mx-auto">
+    <h3 class="text-4xl font-extrabold mb-8 text-center">🛫 Estado Actual de Vuelos</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white/10 backdrop-blur-lg p-6 rounded-xl shadow-lg text-white">
+        <h4 class="text-xl font-bold mb-2">Llegadas</h4>
+        <p class="text-gray-200 mb-3">Consulta vuelos que arriban hoy.</p>
+        <button class="bg-yellow-400 text-black px-4 py-2 rounded hover:bg-yellow-300">Ver Llegadas</button>
+      </div>
+
+      <div class="bg-white/10 backdrop-blur-lg p-6 rounded-xl shadow-lg">
+        <h4 class="text-xl font-bold mb-2">Salidas</h4>
+        <p class="text-gray-200 mb-3">Información de vuelos próximos a despegar.</p>
+        <button class="bg-yellow-400 text-black px-4 py-2 rounded hover:bg-yellow-300">Ver Salidas</button>
+      </div>
+
+      <div class="bg-white/10 backdrop-blur-lg p-6 rounded-xl shadow-lg">
+        <h4 class="text-xl font-bold mb-2">Retrasos</h4>
+        <p class="text-gray-200 mb-3">Revisa vuelos demorados o reprogramados.</p>
+        <button class="bg-yellow-400 text-black px-4 py-2 rounded hover:bg-yellow-300">Ver Retrasos</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AEROLÍNEAS -->
+<section id="aerolineas" 
+  class="relative py-20 bg-cover bg-center text-white"
+  style="background-image:url('https://images.pexels.com/photos/358319/pexels-photo-358319.jpeg');">
+
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative max-w-5xl mx-auto px-6">
+    <h3 class="text-4xl font-bold text-center mb-10">🌍 Aerolíneas Operativas</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- LATAM -->
+      <div class="p-6 bg-white/10 backdrop-blur-lg rounded-xl shadow text-center">
+        <img src="https://www.reportur.com/wp-content/uploads/2025/01/1080x1350_tw_lkdn-1-e1738105376753.jpg"
+             class="h-40 mb-3 mx-auto object-contain">
+        <p class="text-gray-200">LATAM — vuelos nacionales e internacionales.</p>
+      </div>
+
+      <!-- SKY -->
+      <div class="p-6 bg-white/10 backdrop-blur-lg rounded-xl shadow text-center">
+        <img src="https://static.emol.cl/emol50/Fotos/2025/06/12/file_20250612133254.jpg"
+             class="h-40 mb-3 mx-auto object-contain">
+        <p class="text-gray-200">Sky Airline — low cost, rutas populares.</p>
+      </div>
+
+      <!-- VIVA AIR -->
+      <div class="p-6 bg-white/10 backdrop-blur-lg rounded-xl shadow text-center">
+        <img src="https://www.bloomberglinea.com/resizer/hVEl9NbVs0ecEdbrWnVJgLQVP1M=/arc-photo-bloomberglinea/arc2-prod/public/RCTJZYU7SZDTDL724JKM4OVBMY.jpg"
+             class="h-40 mb-3 mx-auto object-contain">
+        <p class="text-gray-200">Viva Air — vuelos económicos por Sudamérica.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios" 
+  class="relative py-20 bg-cover bg-center text-white"
+  style="background-image:url('https://images.pexels.com/photos/1798744/pexels-photo-1798744.jpeg');">
+
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative max-w-6xl mx-auto px-6">
+    <h3 class="text-4xl font-bold text-center mb-10">🧳 Servicios del Aeropuerto</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <div class="bg-white/10 backdrop-blur-lg p-6 shadow rounded-xl text-center">
+        <h4 class="text-xl font-bold mb-2">Equipaje</h4>
+        <p class="text-gray-200">Consigna, embalaje y reclamos.</p>
+      </div>
+
+      <div class="bg-white/10 backdrop-blur-lg p-6 shadow rounded-xl text-center">
+        <h4 class="text-xl font-bold mb-2">Transporte</h4>
+        <p class="text-gray-200">Taxi, buses, alquiler de autos.</p>
+      </div>
+
+      <div class="bg-white/10 backdrop-blur-lg p-6 shadow rounded-xl text-center">
+        <h4 class="text-xl font-bold mb-2">Tiendas y Restaurantes</h4>
+        <p class="text-gray-200">Duty Free, comida, cafeterías.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TERMINALES -->
+<section id="terminales" 
+  class="relative py-20 bg-cover bg-center text-white"
+  style="background-image:url('https://images.pexels.com/photos/1309644/pexels-photo-1309644.jpeg');">
+
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 px-6">
+    <div class="bg-white/10 backdrop-blur-lg shadow rounded-xl p-6">
+      <h4 class="font-bold text-lg mb-2">Terminal 1</h4>
+      <p class="text-gray-200 text-sm">Vuelos nacionales, check-in rápido, comercios básicos.</p>
+    </div>
+
+    <div class="bg-white/10 backdrop-blur-lg shadow rounded-xl p-6">
+      <h4 class="font-bold text-lg mb-2">Terminal 2</h4>
+      <p class="text-gray-200 text-sm">Vuelos internacionales, migraciones, Duty Free.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" 
+  class="relative py-20 bg-cover bg-center text-white text-center"
+  style="background-image:url('https://images.pexels.com/photos/21014/pexels-photo.jpg');">
+
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative max-w-4xl mx-auto px-6">
+    <h3 class="text-4xl font-bold mb-4">📞 Información y Contacto</h3>
+    <p class="text-gray-200 mb-4">Central telefónica: <strong>+51 900 123 456</strong></p>
+    <p class="text-gray-200 mb-8">Correo: <strong>soporte@flysync.com</strong></p>
+
+    <a href="chat-publico.html"
+       class="bg-yellow-400 text-black px-6 py-3 rounded-lg hover:bg-yellow-300 font-bold shadow-lg">
+       Abrir chat de información
+    </a>
+  </div>
+</section>
+
+<footer class="bg-black text-gray-300 py-5 text-center">
+  Aeropuerto Internacional FlySync © 2025 — Todo lo que necesitas para viajar.
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlySync ✈️ - Aerolíneas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen text-white">
+
+<!-- FONDO ESTILO PÁGINA PRINCIPAL -->
+<div class="fixed inset-0"
+  style="
+    background-image:url('https://images.pexels.com/photos/1309644/pexels-photo-1309644.jpeg');
+    background-size:cover;
+    background-position:center;
+  ">
+</div>
+<div class="fixed inset-0 bg-black/50"></div>
+
+<!-- CONTENIDO -->
+<div class="relative z-20 flex flex-col min-h-screen">
+
+  <!-- ENCABEZADO -->
+  <header class="w-full bg-white/10 backdrop-blur-lg py-4 flex justify-between px-10 items-center shadow-lg fixed top-0 left-0 z-30">
+    <h1 class="text-2xl font-extrabold text-blue-300">✈️ FlySync</h1>
+    <button onclick="cerrarSesion()" class="bg-red-500 hover:bg-red-600 px-4 py-2 rounded-lg font-semibold">
+      Cerrar sesión
+    </button>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="mt-32 mb-10 text-center px-6">
+    <h2 class="text-4xl font-extrabold mb-6 text-white drop-shadow-lg">Selecciona una Aerolínea</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-5xl mx-auto">
+
+      <!-- LATAM -->
+      <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 text-center cursor-pointer shadow-xl 
+                  hover:bg-white/20 hover:scale-105 transition"
+           onclick="seleccionarAerolínea('LATAM')">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Latam-logo.png" 
+             class="h-16 mx-auto mb-4">
+        <h3 class="text-xl font-semibold text-white">LATAM Airlines</h3>
+        <p class="text-sm text-gray-200">Vuelos nacionales e internacionales</p>
+      </div>
+
+      <!-- SKY -->
+      <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 text-center cursor-pointer shadow-xl 
+                  hover:bg-white/20 hover:scale-105 transition"
+           onclick="seleccionarAerolínea('Sky Airline')">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Sky_Airline_Logo_2019.svg" 
+             class="h-16 mx-auto mb-4">
+        <h3 class="text-xl font-semibold text-white">Sky Airline</h3>
+        <p class="text-sm text-gray-200">Vuelos económicos y cómodos</p>
+      </div>
+
+      <!-- VIVA AIR -->
+      <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 text-center cursor-pointer shadow-xl 
+                  hover:bg-white/20 hover:scale-105 transition"
+           onclick="seleccionarAerolínea('Viva Air')">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/Viva_Air_Logo.svg" 
+             class="h-16 mx-auto mb-4">
+        <h3 class="text-xl font-semibold text-white">Viva Air</h3>
+        <p class="text-sm text-gray-200">Ofertas y promociones semanales</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-sm text-gray-300 text-center mb-6">
+    © 2025 FlySync Airlines
+  </footer>
+
+</div>
+
+<!-- JS -->
+<script src="aerolineas.js"></script>
+</body>
+</html>

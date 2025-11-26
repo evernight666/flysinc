@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sky Admin - FlySync</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-r from-green-600 via-teal-600 to-blue-700 text-white flex flex-col">
+
+  <header class="bg-white/10 backdrop-blur-lg py-4 px-8 flex justify-between items-center shadow-lg">
+    <h1 class="text-2xl font-extrabold">🧑‍✈️ Panel Sky Airline</h1>
+    <button onclick="cerrarSesion()" class="bg-red-500 hover:bg-red-600 px-4 py-2 rounded-lg font-semibold">Cerrar sesión</button>
+  </header>
+
+  <main class="flex flex-col items-center mt-10">
+    <h2 class="text-3xl font-bold mb-6">Reservas Registradas</h2>
+
+    <div class="bg-white/10 backdrop-blur-md p-6 rounded-xl shadow-xl w-[90%] md:w-[80%]">
+      <table class="w-full text-center text-white">
+        <thead class="border-b border-white/30">
+          <tr>
+            <th class="py-2">👤 Pasajero</th>
+            <th class="py-2">📱 Celular</th>
+            <th class="py-2">✈️ Destino</th>
+            <th class="py-2">🕓 Hora</th>
+            <th class="py-2">💰 Precio</th>
+            <th class="py-2">📅 Fecha Reserva</th>
+          </tr>
+        </thead>
+        <tbody id="tablaReservas"></tbody>
+      </table>
+    </div>
+
+    <div class="mt-10 bg-white/10 p-6 rounded-xl shadow-xl text-center">
+      <h3 class="text-2xl font-bold mb-4">📊 Estado de Asientos</h3>
+      <div id="estadoAsientos" class="space-y-2 text-lg"></div>
+    </div>
+  </main>
+
+  <footer class="mt-auto text-sm text-center py-4 opacity-80">
+    © 2025 FlySync - Sky Airline
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>
